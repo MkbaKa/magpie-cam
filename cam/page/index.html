@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>CAM 图片管理</title
+  ><link rel="stylesheet" href="page.css" />
+  <main>
+    <img src="icon.svg" width="50" alt="" />
+    <h1>图片上下文</h1>
+    <p>让 Codex 按需取回历史图片，保留截图原始像素。</p>
+    <section>
+      <label>处理 Codex 图片 <input id="enabled" type="checkbox" /></label
+      ><label>新会话自动选图 <input id="auto" type="checkbox" /></label
+      ><label
+        >单次处理超时（秒）<input
+          id="timeout"
+          type="number"
+          min="1"
+          max="30"
+          step="1" /></label
+      ><button id="save" disabled>保存设置</button>
+      <span role="status" id="status"></span>
+    </section>
+    <h2>查看会话和原图</h2>
+    <p>
+      在插件安装目录双击
+      <code>图库.cmd</code
+      >。可以搜索特征、预览原图、固定图片或按会话切换手动选择。图库只在本机打开。
+    </p>
+    <h2>检查召回工具</h2>
+    <p>
+      在 Magpie 资源库的 MCP 列表中为 Codex 启用 CAM。重启 Codex 后，使用
+      <code>cam_view_image</code> 按图片旁的完整引用召回原图。
+    </p>
+  </main>
+  <script src="page.js"></script>
+</html>

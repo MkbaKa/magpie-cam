@@ -1,0 +1,9 @@
+*.zip
+*.sqlite*
+*.jsonl
+*.log
+.env*
+.magpie-cam/
+.codegraph/
+node_modules/
+__pycache__/

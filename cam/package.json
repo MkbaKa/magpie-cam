@@ -1,0 +1,17 @@
+{
+  "name": "cam",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "index.ts",
+  "description": "Codex 图片上下文管理与原图召回",
+  "magpie": {
+    "hooks": "hooks.ts",
+    "page": {
+      "title": "CAM · 图片管理",
+      "file": "page/index.html",
+      "icon": "page/icon.svg"
+    }
+  }
+}

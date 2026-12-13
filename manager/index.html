@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>CAM · 本地图库</title
+  ><link rel="stylesheet" href="style.css" />
+  <header>
+    <strong>CAM　/　本地图库</strong><button id="refresh">刷新</button
+    ><button id="quit">退出图库</button>
+  </header>
+  <main>
+    <aside>
+      <h3>最近的会话</h3>
+      <div id="threads"></div>
+      <small id="diag"></small>
+    </aside>
+    <section>
+      <h2 id="title">暂无图片记录</h2>
+      <p id="summary">Codex 首次通过插件发送图片后，会话将显示在这里。</p>
+      <div id="actions" hidden>
+        <nav>
+          <button id="auto">自动选图</button
+          ><button id="manual">手动选择</button><button id="pause"></button
+          ><button id="reset">重置选择</button
+          ><button id="forget">清除索引</button>
+        </nav>
+        <p id="tip"></p>
+        <input
+          id="search"
+          type="search"
+          placeholder="搜索编号、文件名、特征或评价"
+          aria-label="筛选图片"
+        /><select id="filter">
+          <option value="all">全部图片</option>
+          <option value="checked">已固定或选中</option>
+          <option value="compact">已压缩历史</option>
+        </select>
+      </div>
+      <p id="error" role="alert"></p>
+      <div id="grid"></div>
+    </section>
+  </main>
+  <dialog>
+    <form method="dialog"><button>关闭预览</button></form>
+    <img alt="原图预览" />
+  </dialog>
+  <script src="ui.js"></script>
+</html>
